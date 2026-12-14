@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-11-27 07:35 UTC",
- "anchor_month": "2026-11",
+ "updated_at": "2026-12-14 13:16 UTC",
+ "anchor_month": "2026-12",
  "demo": false,
  "targets": {
   "pct_trained": [
@@ -21,19 +21,6 @@
  },
  "history": [
   {
-   "month": "2026-09",
-   "label": "Sep",
-   "submissions": 2,
-   "headcount": 50,
-   "trained": 37,
-   "pct_trained": 74.0,
-   "pct_grade": "Better",
-   "live_workflows": 6,
-   "workflows_grade": "Better",
-   "depts": 4,
-   "depts_grade": "Better"
-  },
-  {
    "month": "2026-10",
    "label": "10",
    "submissions": 0,
@@ -49,6 +36,19 @@
   {
    "month": "2026-11",
    "label": "11",
+   "submissions": 0,
+   "headcount": 0,
+   "trained": 0,
+   "pct_trained": null,
+   "pct_grade": "No data",
+   "live_workflows": 6,
+   "workflows_grade": "Better",
+   "depts": 4,
+   "depts_grade": "Better"
+  },
+  {
+   "month": "2026-12",
+   "label": "12",
    "submissions": 0,
    "headcount": 0,
    "trained": 0,
